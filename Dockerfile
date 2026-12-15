@@ -6,7 +6,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends \
       ca-certificates curl gosu xvfb xauth bash libglib2.0-bin \
     && curl -fSL --retry 3 \
-      "https://github.com{ORCA_VERSION}/orca-ide_${ORCA_VERSION}_amd64.deb" \
+      "https://github.com/stablyai/orca/releases/download/v${ORCA_VERSION}/orca-ide_${ORCA_VERSION}_amd64.deb" \
       -o /tmp/orca-ide.deb \
     && apt-get install -y --no-install-recommends /tmp/orca-ide.deb \
     && rm -f /tmp/orca-ide.deb \
