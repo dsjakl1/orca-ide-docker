@@ -51,7 +51,7 @@ jobs:
           fi
 
       - name: Build and push image
-        if: steps.check.outputs.exists == 'false'
+        if: github.event_name == 'workflow_dispatch' || steps.check.outputs.exists == 'false'
         uses: docker/build-push-action@v6
         with:
           context: .
