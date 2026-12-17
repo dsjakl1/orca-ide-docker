@@ -19,4 +19,4 @@ if [ -n "${ORCA_PAIRING_ADDRESS:-}" ]; then
   ARGS+=(--pairing-address "$ORCA_PAIRING_ADDRESS")
 fi
 
-exec gosu orca xvfb-run -a /opt/Orca/resources/bin/orca-ide "${ARGS[@]}"
+exec gosu orca /opt/Orca/resources/bin/orca-ide "${ARGS[@]}"
